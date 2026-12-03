@@ -30,7 +30,9 @@ classdef kview < handle
 
         % main function
         function app = kview(varargin)
-        
+            
+            mlock % prevents errors from the user using clear all in the command window
+
             persistent kvSingleton
             
             % if app already exist simply return it
